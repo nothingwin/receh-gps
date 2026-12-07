@@ -2,18 +2,18 @@
 
 Writes one line to /output/entry.txt: a single line of dialogue in the
 voice of a GPS unit speaking to a driver who is completely lost. The
-comedy is the title premise itself — the calm, chirpy nav voice keeps
-issuing directions while admitting it has no idea where they are either,
-and the flat machine-deadpan tag lands on the one thing a GPS is
-supposed to provide: certainty. The line is 114 characters, inside the
-gate's 1-to-200-character cap.
+line opens exactly like a real navigation instruction, then escalates
+inside the situation — turn right, start a new life — and closes with
+the chirpy machine helpfully offering to update the driver's home
+address, each clause raising the stakes on the first read. The line is
+104 characters, inside the gate's 1-to-200-character cap.
 """
 
 import os
 
 LINE = (
-    "In 200 metres, turn left. I have no idea where we are either, but "
-    "one of us has to sound sure. It will not be you."
+    "In three hundred metres, turn right, then immediately start a new "
+    "life. I will update your home address."
 )
 assert 1 <= len(LINE) <= 200
 
