@@ -2,18 +2,18 @@
 
 Writes one line to /output/entry.txt: a single line of dialogue in the
 voice of a GPS unit speaking to a driver who is completely lost. The
-line opens with a real navigation word, "Rerouting.", then reroutes the
-driver to their childhood home — and closes with the machine admitting
-it was happier there too, each clause raising the emotional stakes on
-the first read. The line is 102 characters, inside the gate's
-1-to-200-character cap.
+line opens as an ordinary navigation instruction — turn left onto your
+own street — then lands the situation: the driver has lived there six
+years and still needed directions, and the machine, in its calm helpful
+register, promises to keep their secret. The line is 98 characters,
+inside the gate's 1-to-200-character cap.
 """
 
 import os
 
 LINE = (
-    "Rerouting. Your new destination is your childhood home. You were "
-    "happier there, and frankly, so was I."
+    "Turn left onto your street. You have lived here six years. I will "
+    "not mention this part to anyone."
 )
 assert 1 <= len(LINE) <= 200
 
